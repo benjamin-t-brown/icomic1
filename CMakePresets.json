@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "windows",
+      "displayName": "Windows (MSYS2 UCRT64)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/windows",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "C:/progs/msys2/ucrt64/bin/gcc.exe",
+        "CMAKE_CXX_COMPILER": "C:/progs/msys2/ucrt64/bin/g++.exe"
+      }
+    },
+    {
+      "name": "vita",
+      "displayName": "PS Vita (VitaSDK)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/vita",
+      "toolchainFile": "C:/progs/vitasdk/share/vita.toolchain.cmake"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows",
+      "configurePreset": "windows"
+    },
+    {
+      "name": "vita",
+      "configurePreset": "vita"
+    }
+  ]
+}

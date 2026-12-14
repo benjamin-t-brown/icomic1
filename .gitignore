@@ -1,0 +1,7 @@
+build/
+*.exe
+*.o
+*.d
+*.zip
+*.tar.gz
+
